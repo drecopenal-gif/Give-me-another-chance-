@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhakti - Ek Dil Thi Maafi</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Gujarati:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root {
+        --bg-primary: #0f0f14;
+        --bg-secondary: #1a1a23;
+        --text-primary: #f5f5f7;
+        --text-secondary: #a1a1aa;
+        --accent: #8b5cf6;
+        --accent-light: #a78bfa;
+        --card-border: rgba(255,255,255,0.08);
+    }
+    
+    * {
+        scroll-behavior: smooth;
+    }
+    
+    body {
+        font-family: 'Noto Sans Gujarati', 'Inter', sans-serif;
+        background: var(--bg-primary);
+        color: var(--text-primary);
+        line-height: 1.9;
+        letter-spacing: 0.2px;
+    }
+    
+    .gujarati-text {
+        font-family: 'Noto Sans Gujarati', sans-serif;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+    
+    .gradient-bg {
+        background: radial-gradient(1200px 600px at 50% -10%, rgba(139, 92, 246, 0.15), transparent 70%),
+                    radial-gradient(800px 400px at 100% 10%, rgba(236, 72, 153, 0.12), transparent 70%),
+                    var(--bg-primary);
+    }
+    
+    .glass-card {
+        background: rgba(26, 26, 35, 0.6);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid var(--card-border);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+    
+    .fade-in {
+        animation: fadeIn 1.2s ease-out forwards;
+        opacity: 0;
+    }
+    
+    @keyframes fadeIn {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+    }
+    
+    .divider {
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.3), transparent);
+        margin: 2rem 0;
+    }
+    
+    .quote-mark {
+        font-size: 4rem;
+        line-height: 1;
+        background: linear-gradient(135deg, var(--accent), var(--accent-light));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        opacity: 0.4;
+    }
+    
+    #scrollProgress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--accent), var(--accent-light));
+        z-index: 50;
+        transition: width 0.1s ease;
+    }
+    
+    .heart-pulse {
+        animation: pulse 2s ease-in-out infinite;
+    }
+    
+    @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.1); opacity: 0.8; }
+    }
+    
+    @media (max-width: 390px) {
+        .gujarati-text {
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+        .quote-mark {
+            font-size: 3rem;
+        }
+    }
+</style>
+</head>
+<body class="gradient-bg min-h-screen">
+    <div id="scrollProgress"></div>
+    
+    <!-- Header -->
+    <header class="py-8 md:py-12 px-4 md:px-8">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <div class="inline-flex items-center gap-3 mb-4">
+                <svg class="w-8 h-8 heart-pulse" fill="url(#gradient)" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+                <h1 class="text-2xl md:text-3xl font-semibold tracking-wide">Dil Thi Maafi</h1>
+            </div>
+            <p class="text-sm md:text-base text-gray-400">An honest apology from the heart</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-4 md:px-8 pb-16 md:pb-24">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass-card rounded-2xl md:rounded-3xl p-6 md:p-12 lg:p-16 fade-in" style="animation-delay: 0.2s;">
+                <div class="relative mb-8">
+                    <span class="quote-mark absolute -top-2 -left-1 md:-left-4">“</span>
+                </div>
+                
+                <div class="gujarati-text text-base md:text-lg lg:text-xl text-gray-200 leading-relaxed">BHAKTI ek vat kau tne dil thi aaje hu hari gayo bau bolto to ne hu ke I always win I always win mu hammesha jitu hu pn aaje hu hari gayo
+
+Bhakti sachukalma mne evu fil thai rahyu chhe ke aapdu releshonship mara karne j bagdyu chhe
+
+Aaje me aapde jayre tn kalol mukine aavyo pachi me bau vicharyu ke me bahkti sathe bau khotu karyu
+
+Hve mne thodu thdou evu fil thay chhe ke naa chahta tne ane dekha maa mu control karvani koshish karyo too jani joi ne nai beta 😖
+
+Mu tne kapdani babte samjva magto to ke aa kapda peri chhokaro kharab najr rakhe chhe kai aadu aavdu naa thai jay
+
+Pn ema hu khoto hato ena chhkar ma hu tne choice to naa block kari sachu ne
+
+Haro haq bane chhe tu j diside kari sake ke tare su pervu
+
+Ane pachi pn te eva short kapda pervanu bandh Kari dihu tu tu maru maan rakhti tu
+
+Pn jayre ek vakht kahli tu peri lai ema ma pn me overthink kari tne bau khotu bolyo to mari sasu maa ne pn bau boli gayo to
+
+Pn bhakti ksm thi mne nai khabr chhela 3 mahina thi mar sathe su thatu tu
+
+An aaje me doctor ne call karyo to 6:30 bus maa besine te inne kidhu tar nus nu aavu chhe etele tu nani nai babaro e bau chidai jato to divy pn hve call ma evu karto to chikudaa chhela 3 mahina thi tara savbhv bau kharab thai gayo h
+
+To pn mari bhul hati pn bhakti hme mare saru chhe an sachukalma ma mne mari bhul dekhai gai chhe
+
+Mu mari badhi bhulo સ્વીકારું hu jaan
+
+Peli id nu e id maato me khotu j karyu tu ena mate to jayre hu tari same aavu etele tu mne bau j martje divy naa hate pn mne maravdavje
+
+Te mara mate tari juni id delete mari didhi aa navi id maa pn tu aatlu saru rakhti ti pn ek nani id naa lidhe me tari sathw bau moto jagdo karyo ne tne bau bhlu buru bolyo
+
+Pn bhakti ksm thi mu tara pn saq nato karto naa atyre pn nai karto naa hu tara pr saq kare samji jaan ksm thi 🥺
+
+Mu tne Khali puchto to jaan ke aavu Kem aavyo tu ema pn bhul mari hati ke over bolto to vadhara no jagdo karyo ena mate hu tara thi sacha dile mafi magu chhu
+
+An hvethi aavu nai thay bhakti pls maf kari deje
+
+Ane bhavik nu bhakti mare bahvik thi kai problem nai mne kbabr chhe ke tu Bhavik ne kelu chahi hi tamari bonding ketli sari h
+
+An pelu pn lakhai gayu ke mari dilthi duaa chhe ke ----- tne kadi naa male
+
+Bhakti mara kevathi thodi thai jaa bachha
+
+To pn mare aavu naa kevu joiye
+
+Mu manu chhu aa vakhte aapdu releshonship mara lidhe bau bagdyu ane
+
+Aaje bi mu tane bolyo ke mu Mummy papa ne aapdu ne tara EX nu kai day badhu enaa mate I am really sorry jaaan mu evu kashu naa kari saku jiv
+
+Mu tari dilthi bhakti bau j respect karu chhu aa lakhta lakhat pn mu roi ryo chhu bhakti mn bau pachhtao thay chhe je tu bus maa roti ti ne mne eteleu hurt thutu ke taro hath pakudu ne tne etele kau mu su tari sathe rade nai pn kevani himmat nati thati jo tne khotu lagi jwse to etele mu pn chuo chao besi rahyo
+
+Aapde banen relationship maa avyya pachi me ketlo try karyo beta ke tari ijjt hamesha bachhe beta tne jayre pelu e thayu UFM nu tayre me mara badha bhai bandhe e em j kidhu tu ke aa me ine force karyo to ke lai jaa kasu naa thay e bapri to nati lai jati badhu mu mara uapr lai leto to
+
+pelu bokda par kiss varu thyu tu mne pela puchyu tu ke peli to tn jjbr kiss karti bhale te mara keva pr karti ti pn badha su joyu tu ke tu mn kiss karti ti ma mathu sakhu kari
+
+Me badha ne I'm j kidhu tu nana ame nata pela ke sachu bol amne kahbr j chhe pachi me kidhi eto me kari te eto naa n padti ti
+
+Aa badha R R ketlaa tn evu lagtu hase bachha mne rate aai ne koi kai gayu hu roto rai gayu me kai karyu ne badhu kharadayu ne jayre e last malya taan e vakhte ame eteme tata chokadite keva marya ta tn khabr nai bhakti tu e joi ne tu pote ghabarai jai
+
+Mn koi mara vishe boli jay e sahn thai jaay pn koi tara vishs boli jaay e mne jaray sahn nai thatu
+
+BHAKTI mari bhul hati mne ek mouko aapo hve tne sikayt no moko nai aapu ksm thi sachhu
+
+Ane cast marrge nu atyre naa vichar haju var chhe ane jayre aapde pachh relationship aavishu thodo time thase etele mu kai day tne pela j ke su panle hato maro ok atyre releshonship nu please naa viachr
+
+ 
+                <div class="divider mt-12"></div>
+                
+                <div class="flex items-center justify-center gap-2 text-gray-500 text-sm mt-8">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span>Written with a sincere heart</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 text-center border-t border-gray-800/50">
+        <p class="text-gray-500 text-xs md:text-sm">Created with respect & honesty</p>
+    </footer>
+
+    <script>
+        // Scroll progress indicator
+        window.addEventListener('scroll', () => {
+            const scrollProgress = document.getElementById('scrollProgress');
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            scrollProgress.style.width = scrollPercent + '%';
+        });
+
+        // Fade in on load
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.fade-in').forEach((el, index) => {
+                el.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+    </script>
+</body>
+</html>
